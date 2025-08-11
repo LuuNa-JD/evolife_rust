@@ -3,14 +3,7 @@
 Projet de simulation **multi‑agents** en Rust / Bevy où des créatures apprennent à **survivre** (se nourrir, éviter le danger, se reproduire) via **DQN** (Deep Q‑Network, Burn/burn‑tch + LibTorch), tout en développant un **proto‑langage** audio émergent. Les agents communiquent par brefs messages sonores dont les « gènes de langage » évoluent (fréquence, rythme, complexité tonale, préférence à communiquer).
 Petite réference à un épisode de la série Black Mirror !
 
-<video src="test.mp4"
-       controls
-       autoplay
-       loop
-       muted
-       playsinline
-       width="700">
-</video>
+![demo](demo.gif)
 
 ---
 
