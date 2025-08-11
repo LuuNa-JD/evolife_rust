@@ -1,0 +1,14 @@
+[package]
+name = "evolife_rust"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+bevy = { version = "0.16.1", features = ["bevy_audio"] }
+rand = "0.9.1"
+fastrand = "2.3.0"
+burn = "0.17.1"
+burn-tch = "0.17.1"
+burn-autodiff = "0.17.1"
+rodio = "0.20.1"
+hound = "3.5.1"
